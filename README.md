@@ -6,12 +6,12 @@ Herramienta de **reconocimiento web pasivo** escrita en Python. Escanea puertos,
 
 ## Decisiones del proyecto
 
-- **Idioma del código:** español. Nombres de variables, funciones, comentarios y mensajes de error en español de forma consistente (R1.3).
-- **Estructura:** layout `src/` con instalación editable (R1.4, R12.4). Así `python -m pyrecon.cli` funciona desde cualquier carpeta (R11.1).
+- **Idioma del código:** español. Nombres de variables, funciones, comentarios y mensajes de error en español de forma consistente.
+- **Estructura:** layout `src/` con instalación editable. Así `python -m pyrecon.cli` funciona desde cualquier carpeta.
 
 ## Requisitos
 
-- Python 3.10 o superior (probado con 3.15).
+- Python 3.10 o superior.
 
 ## Instalación
 
@@ -41,8 +41,8 @@ python -m pyrecon.cli -u http://localhost:3000
 
 | Flag | Descripción | Por defecto |
 | --- | --- | --- |
-| `-u URL` | URL objetivo (http:// o https://). Obligatoria salvo con `--compare`. | — |
-| `-p PUERTOS` | Puertos o rangos: `80,443,8000-8100`. | Los 15 puertos comunes (R12.3) |
+| `-u URL` | URL objetivo (`http://` o `https://`). Obligatoria salvo con `--compare`. | — |
+| `-p PUERTOS` | Puertos o rangos: `80,443,8000-8100`. | 15 puertos comunes |
 | `-d N` | Profundidad máxima de crawling. | `2` |
 | `-m N` | Máximo de páginas a visitar. | `30` |
 | `-o ARCHIVO` | Reporte `.json` o `.html`. Sin él, solo resumen por consola. | — |
@@ -50,13 +50,13 @@ python -m pyrecon.cli -u http://localhost:3000
 | `--db RUTA` | Ruta de la base de datos SQLite. | Raíz del proyecto |
 | `--port-timeout S` | Timeout por puerto en segundos. | `0.5` |
 | `--http-timeout S` | Timeout HTTP en segundos. | `5` |
-| `--insecure` | No verificar SSL (solo si se pide explícitamente). | desactivado |
+| `--insecure` | No verificar el certificado SSL (solo si se pide explícitamente). | desactivado |
 | `--verbose` | Mostrar detalle de errores. | desactivado |
-| `--help` | Muestra esta ayuda. | — |
+| `--help` | Muestra la ayuda. | — |
 
 ## Estado del proyecto
 
-- [x] Fase 1 — CLI mínimo (en curso)
+- [x] Fase 1 — CLI mínimo
 - [ ] Fase 2 — Modelo `Finding` + SQLite
 - [ ] Fase 3 — Escaneo de puertos
 - [ ] Fase 4 — Cabeceras HTTP + tecnologías
@@ -64,4 +64,4 @@ python -m pyrecon.cli -u http://localhost:3000
 - [ ] Fase 6 — Reportes JSON/HTML + comparación
 - [ ] Fase 7 — Tests, empaquetado y documentación
 
-El_detalle de cada fase está en `docs/fases.md`.
+El detalle de cada fase está en `docs/fases.md`.
