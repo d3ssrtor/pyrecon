@@ -65,3 +65,7 @@ python -m pyrecon.cli -u http://localhost:3000
 - [ ] Fase 7 — Tests, empaquetado y documentación
 
 El detalle de cada fase está en `docs/fases.md`.
+
+## Uso asistido por IA
+
+Este proyecto se está desarrollando como ejercicio de aprendizaje con apoyo asistido de IA (OpenCode, modelo Big Pickle). La IA se usa como guía para explicar conceptos, revisar código y ayudar a estructurar el proyecto; las decisiones y la implementación las realiza el autor.
