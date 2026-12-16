@@ -1,7 +1,7 @@
 """Contrato de la Fase 1. Estos tests definen lo que debe hacer tu CLI.
 
 TDD: están ROJOS a propósito. Tu trabajo es implementar cli.py hasta que
-estén en verde. Ningún test hace peticiones de red (R9.2).
+estén en verde. Ningún test hace peticiones de red.
 """
 
 import pytest

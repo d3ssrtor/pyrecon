@@ -1,6 +1,6 @@
 """Interfaz de línea de comandos de PyRecon.
 
-FASE 1 — requisitos R1 y R2.
+FASE 1 — interfaz de línea de comandos.
 """
 
 import argparse
@@ -65,7 +65,7 @@ def construir_parser() -> argparse.ArgumentParser:
 
 
 def validar_argumentos(parser: argparse.ArgumentParser, args) -> None:
-    """Validaciones que argparse no hace por nosotros (R2.2, R2.9)."""
+    """Validaciones que argparse no hace por nosotros."""
     if args.compare is None:
         if not args.u:
             parser.error("Falta la URL objetivo: usa -u URL o --compare ID_A ID_B")
